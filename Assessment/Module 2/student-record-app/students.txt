@@ -1,0 +1,13 @@
+STUDENT RECORDS
+
+ID: 101
+Name: Arun
+Department: CSE
+
+ID: 102
+Name: Priya
+Department: ECE
+
+ID: 103
+Name: Kumar
+Department: IT
