@@ -1,0 +1,35 @@
+server:
+  port: 8083
+
+spring:
+  application:
+    name: booking-service
+
+  datasource:
+    url: jdbc:mysql://localhost:3306/booking_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: root
+    password: root
+    driver-class-name: com.mysql.cj.jdbc.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+        jdbc:
+          time_zone: UTC
+
+  cloud:
+    openfeign:
+      client:
+        config:
+          trip-service:
+            connectTimeout: 3000
+            readTimeout: 5000
+            loggerLevel: basic
+
+services:
+  trip-service:
+    url: ${TRIP_SERVICE_URL:http://localhost:8082}
