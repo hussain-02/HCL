@@ -1,0 +1,52 @@
+﻿ASSIGNMENT 9 - BASIC PRODUCTION MONITORING CHECKLIST
+
+1. AVAILABILITY
+[ ] Check whether the application is running.
+[ ] Monitor application health endpoints.
+[ ] Monitor application uptime.
+[ ] Configure alerts when the application becomes unavailable.
+[ ] Check database connectivity and availability.
+
+2. LATENCY / PERFORMANCE
+[ ] Monitor average API response time.
+[ ] Monitor p95 and p99 response times.
+[ ] Identify slow REST API endpoints.
+[ ] Monitor database query response time.
+[ ] Investigate sudden increases in response time.
+
+3. ERRORS
+[ ] Monitor HTTP 4xx response rates.
+[ ] Monitor HTTP 5xx response rates.
+[ ] Track application ERROR-level logs.
+[ ] Track validation failures separately from server failures.
+[ ] Use correlation IDs to trace requests across services.
+[ ] Configure alerts for unusual increases in errors.
+
+4. RESOURCE UTILIZATION
+[ ] Monitor CPU utilization.
+[ ] Monitor JVM heap and non-heap memory.
+[ ] Monitor garbage collection activity and pauses.
+[ ] Monitor disk space and log file growth.
+[ ] Monitor database connection pool usage.
+[ ] Monitor thread usage.
+
+5. LOGGING AND SECURITY
+[ ] Verify that timestamps and log levels are present.
+[ ] Verify that correlation IDs appear in request logs.
+[ ] Never log passwords, tokens, or sensitive personal data.
+[ ] Restrict access to production logs.
+[ ] Configure log rotation and retention.
+[ ] Review ERROR and WARN logs regularly.
+
+6. ALERTING AND RESPONSE
+[ ] Define alert thresholds using the application's normal baseline.
+[ ] Send alerts to the responsible support team.
+[ ] Document incident investigation steps.
+[ ] Record recurring failures and their root causes.
+[ ] Verify backup and recovery procedures.
+
+CONCLUSION
+
+Production monitoring helps the team detect availability problems,
+performance degradation, application errors, and resource exhaustion
+before they significantly affect users.
