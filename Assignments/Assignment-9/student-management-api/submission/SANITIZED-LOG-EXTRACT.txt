@@ -1,0 +1,18 @@
+﻿ASSIGNMENT 9 - SAMPLE SANITIZED LOG EXTRACT
+
+Note: The following entries are illustrative examples, not captured application output.
+
+2026-12-30 09:30:00.123 INFO  [main] [CID:] ApplicationStartupLogger - Student Management API application started successfully
+2026-12-30 09:30:00.456 INFO  [main] [CID:] ApplicationStartupLogger - Application is ready to receive requests
+2026-12-30 09:31:10.456 INFO  [http-nio-8080-exec-1] [CID:abc-123] GradeService - Grade lookup completed successfully
+2026-12-30 09:32:15.789 WARN  [http-nio-8080-exec-2] [CID:xyz-456] LoggingValidationExceptionHandler - Request validation failed. URI=/api/students, errorCount=2
+2026-12-30 09:33:20.123 ERROR [http-nio-8080-exec-3] [CID:pqr-789] GradeService - Unexpected failure while processing grade lookup
+
+SANITIZATION REVIEW
+
+1. No passwords are logged.
+2. No JWT tokens or Authorization headers are logged.
+3. No student names, email addresses, or phone numbers are logged.
+4. No request or response body is logged.
+5. Correlation IDs are included for request tracing.
+6. Exception stack traces may be retained in protected diagnostic logs, but must be reviewed to ensure they do not expose secrets.
